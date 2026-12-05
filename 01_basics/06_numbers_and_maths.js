@@ -7,14 +7,37 @@ console.log(balance)  //[Number: 100]
 console.log(balance.toFixed(2))  // 100.00
 
 const n = 123.8966
-console.log(n.toPrecision(4))
+console.log(n.toPrecision(4))  // 123.9
+
+// 1.First 4 significant digits: 123.9
+// 2.Next digit is 9, so round up.
+// 3.Result: 123.9
+
+console.log(n.toFixed(2))  // 123.90
+
+// JavaScript looks at the digit immediately after the last digit you want to keep.
+// If that digit is 5 or greater → rounds up.
+// If that digit is less than 5 → keeps the previous digit unchanged.
 
 const num = 10000000
 console.log(num.toLocaleString('en-IN')) // 1,00,00,000
 
-//Number.MAX_SAFE_INTEGER
-// Number.MAX_VALUE
-// Number.MIN_VALUE
+//Number.MAX_SAFE_INTEGER  ==> 9007199254740991  ==> largest integer that JavaScript can represent and compare accurately without losing integer precision.
+console.log(Number.MAX_SAFE_INTEGER + 1); // 9007199254740992
+console.log(Number.MAX_SAFE_INTEGER + 2);  // 9007199254740992
+
+//Notice that adding 1 and adding 2 produce the same result in this example.
+//Why? JavaScript cannot reliably distinguish all integers beyond the safe integer limit.
+
+
+// Number.MAX_VALUE  ==> 1.7976931348623157×10^308
+// Number.MIN_VALUE  ==> 5×10^(-324)
+
+// Important: Number.MIN_VALUE is NOT the most negative number. It is the smallest positive number.
+
+// For the most negative finite number, use:
+console.log(-Number.MAX_VALUE); 
+
 
 
 //########################## Math ##################################
