@@ -27,6 +27,10 @@ console.log(typeof age)
 console.log(typeof undefined)  // undefined
 console.log(typeof null)  // object
 
+console.log(typeof Number)  // function ==> Number is a built-in JavaScript constructor.
+console.log(typeof number)  // undefined 
+
+
 
 /*
 Interview point: null is a primitive value, but typeof null returns "object" due to a legacy bug in JavaScript.
