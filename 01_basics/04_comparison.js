@@ -23,6 +23,15 @@ console.log(undefined == 0)  // flase
 console.log(undefined > 0)  // false
 console.log(undefined < 0)  // false
 
+console.log(null == undefined);  // true
+console.log(null === undefined); // false
+
+/*
+Remember this for interviews
+    null means an intentional absence of a value.
+    undefined means a value has not been assigned or is missing.
+    They have different types but are specially treated as equal by ==.
+*/
 
 /*
 Rule of thumb:

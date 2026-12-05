@@ -34,9 +34,23 @@ console.log("hello" + " surjeet") // hello Surjeet
 
 console.log("1" + 2)  // 12
 console.log(1 + "2")  // 12
-console.log("1" + 2 + 2)  // 122 => first operand is string
+console.log("1" + 2 + 2)  // 122 => left to right operation
 
 console.log(1 + 2 + "2")  // 32 
 
 
+console.log("1" * 2);  // 2 (number)
+console.log("1" / 2);  // 0.5 (number)
+console.log("1" % 2);  // 1 (number)
+console.log("2" ** 3); // 8 (number)
+
+/*
+1. In JavaScript, the + operator performs either addition or string concatenation.
+   When one operand is a string, JavaScript converts the other operand to a string and concatenates them.
+
+2. JavaScript automatically converts types during operations. This is called Type Coercion.
+
+3. Remember: + can concatenate strings, whereas -, *, and / generally convert numeric strings into numbers.
+
+*/
 
