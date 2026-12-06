@@ -13,13 +13,23 @@ const brr = ["Superman", "Flash", "Batman"]
 const crr = [...arr, ...brr]
 //console.log(crr)  // [ 'Thor', 'Ironman', 'Spiderman', 'Superman', 'Flash', 'Batman' ]
 
+/*
+The flat() method is used to flatten nested arrays into a single array.
+    flat(1) → Flattens one level.
+    flat(2) → Flattens two levels.
+    flat(3) → Flattens three levels.
+    flat(Infinity) → Flattens all nested levels.
+
+Interview point: flat() does not modify the original array. It returns a new array.
+*/
+
 // const drr = [1, 2, 3, [4, 5, 6], 7, [6, 7, [8, 9]]]
 // const err = drr.flat(2) // hover cursor on flat to know about it
 // console.log(err)
 
-console.log(Array.isArray("Surjeet"))  //false
-console.log(Array.from("Surjeet"))  // return an array
-console.log(Array.from({name: "Surjeet"}))  // []
+console.log(Array.isArray("Surjeet"))  //false  => Because "Surjeet" is a string, not an array.
+console.log(Array.from("Surjeet"))  // return an array  => Array.from() converts an iterable or array-like value into an array.
+console.log(Array.from({name: "Surjeet"}))  // [] => empty array b/c object is not iterable
 
 let score1 = 100
 let score2 = 200

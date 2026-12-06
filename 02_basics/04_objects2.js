@@ -1,3 +1,4 @@
+// Creating an object using a constructor
 // const regUser = new Object()
 
 const regUser = {}
@@ -38,7 +39,7 @@ const obj4 = {...obj1, ...obj2, ...obj3} // merge objects
 const obj5 = Object.assign({}, obj1, obj2, obj3) // merge in an empty object{}, and make it obj5
 
 
-// objects destructuring
+// objects destructuring ==> allows you to extract properties from an object and store them in variables easily.
 
 const course = {
     courseName: "JavaScript",
@@ -48,7 +49,8 @@ const course = {
 
 // course.mentor
 
-const {mentor} = course
+const {price, mentor} = course
+console.log(price)  // 1999
 console.log(mentor)  // Surjeet 
 
  
