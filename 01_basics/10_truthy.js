@@ -24,7 +24,15 @@ if(Object.keys(obj).length === 0){
     console.log("Object is emppty")
 }
 
-// Nullish Coalescing Operator (??): null undefined
+/*
+The Nullish Coalescing Operator (??) in JavaScript is used to provide a default value when the left-hand side is either null or undefined.
+
+Syntax:
+    let result = value ?? defaultValue;
+    If value is null or undefined, it returns defaultValue.
+    Otherwise, it returns value.
+    
+*/
 
 let val;
 

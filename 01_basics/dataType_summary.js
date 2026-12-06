@@ -4,7 +4,7 @@ const id1 = Symbol('123')
 const id2 = Symbol('123')
 
 console.log(id1==id2)  // false
-console.log(typeof id1)
+console.log(typeof id1)  // symbol
 
 // Reference (Non-Primitive)  ==> Array, Objects,  Functions
 
@@ -38,5 +38,5 @@ let user2 = user1
 
 user2.email = "raaz@gmail.com"
 
-console.log(user1.email)
-console.log(user2.email)
+console.log(user1.email)  // raaz@gmail.com
+console.log(user2.email)  // raaz@gmail.com

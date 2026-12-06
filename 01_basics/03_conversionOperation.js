@@ -44,6 +44,8 @@ console.log("1" / 2);  // 0.5 (number)
 console.log("1" % 2);  // 1 (number)
 console.log("2" ** 3); // 8 (number)
 
+//This automatic type conversion is called Implicit Type Coercion.
+
 /*
 1. In JavaScript, the + operator performs either addition or string concatenation.
    When one operand is a string, JavaScript converts the other operand to a string and concatenates them.
